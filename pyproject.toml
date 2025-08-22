@@ -1,0 +1,18 @@
+[project]
+name = "tts2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "demucs>=4.0.1",
+    "denoiser>=0.1.5",
+    "kokoro>=0.9.4",
+    "noisereduce>=3.0.3",
+    "numpy>=2.2.6",
+    "openai>=1.100.2",
+    "pedalboard>=0.9.17",
+    "pydub>=0.25.1",
+    "soundfile>=0.13.1",
+    "torchaudio>=2.8.0",
+]
